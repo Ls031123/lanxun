@@ -1,0 +1,10 @@
+{
+  "name": "hubei-lanxun-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "湖北兰荀公司官网",
+  "scripts": {
+    "start": "npx serve . -p 3000 --listen 0.0.0.0",
+    "dev": "npx serve . -p 3000 --listen 0.0.0.0"
+  }
+}
